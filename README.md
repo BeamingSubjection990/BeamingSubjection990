@@ -13,10 +13,10 @@
 ---
 
 ### About Me
-- **BSc (Hons) in Information Technology** student at **SLIIT** (Cyber Security specialization)
-- **Oracle Cloud Infrastructure (OCI)** Foundations Associate certified
-- I build lightweight Linux tools, desktop widgets, automation scripts, and web/mobile apps
-- Former **ERPNext** implementation intern & host of *Tech Quest*
+- **BSc (Hons) in IT (Cyber Security)** undergrad at **SLIIT**
+- **OCI Foundations Associate** certified
+- Currently diving into networking, Linux security, and hands-on labs — while building random scripts and widgets on the side for fun
+- Writing about what I learn (and break) on **[ByteStream](https://thamiraweediyage.wordpress.com/)**
 
 ---
 
